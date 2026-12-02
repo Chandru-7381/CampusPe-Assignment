@@ -1,0 +1,8 @@
+.env
+.venv/
+campuspe_qa/.env
+campuspe_qa/.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.zip
